@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>沖縄の天気</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <h1>Today's Weather</h1>
+    <div id="weather-content" class="weather-card">
+      <p>読み込み中...</p>
+    </div>
+    <button class="back-btn" onclick="location.href='index.html'">戻る</button>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    getWeatherByCity('Naha'); // ← 都市名を指定
+  </script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+body {
+  background-color: #bde9fa;
+  font-family: "Helvetica", "Arial", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 400px;
+  background-color: #bde9fa;
+  text-align: center;
+  padding: 30px 20px;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-size: 26px;
+  margin-bottom: 40px;
+}
+
+button {
+  width: 100%;
+  background: white;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 0;
+  font-size: 20px;
+  margin: 10px 0;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #e6f5ff;
+}
+
+.weather-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.weather-icon {
+  width: 80px;
+  height: 80px;
+}
+
+.back-btn {
+  font-size: 18px;
+  background: white;
+  border-radius: 10px;
+  padding: 12px;
+  width: 100%;
+}
